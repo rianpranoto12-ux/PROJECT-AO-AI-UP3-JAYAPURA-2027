@@ -26,4 +26,4 @@ Jalankan `python -m http.server 8000` di folder hasil ekstraksi, lalu buka http:
 
 Antarmuka berada di index.html dan style.css. Logika impor, filter serta ekspor berada di app.js. Pembaca Excel menggunakan SheetJS CE 0.20.3 dengan lisensi Apache 2.0 di LICENSE-SheetJS.txt.
 
-Logo PLN dari https://commons.wikimedia.org/wiki/File:Logo_PLN.svg . Logo kiri memakai distribusi.png.
+Kedua logo di kiri atas memakai distribusi.png dan pln.png.
